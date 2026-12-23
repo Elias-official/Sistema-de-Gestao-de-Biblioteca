@@ -1,0 +1,6 @@
+LIVRO|sdajklsa|298390128
+REVISTA|90|elias
+LIVRO|2983|oi
+LIVRO|O romance|um romance
+REVISTA|15|neymar e jogos
+LIVRO|shakerpsare o prodigio|conta a vida de um ser
